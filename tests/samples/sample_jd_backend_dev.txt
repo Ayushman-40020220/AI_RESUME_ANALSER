@@ -1,0 +1,16 @@
+Job Title: Senior Backend Developer
+Company: FinScale Systems
+
+What You Will Do
+- Design and operate high-throughput REST APIs and microservices.
+- Optimize PostgreSQL queries, indexing strategies, and Redis caching layers.
+- Maintain CI/CD automation, Docker images, and Kubernetes deployments.
+
+Requirements
+- 3+ years of experience in backend development with Python or Node.js.
+- Strong experience with FastAPI or Django, REST APIs, PostgreSQL, and Redis.
+- Production familiarity with Docker, Kubernetes, Linux, and Git.
+- Bachelor's degree in Computer Science or equivalent experience.
+
+Nice to Have
+- Experience with GraphQL, Apache Kafka, AWS, or Terraform.

@@ -1,0 +1,43 @@
+"""Pydantic schema exports."""
+
+from backend.app.schemas.schemas import (
+    BatchMatchRequest,
+    BatchMatchResponse,
+    HealthResponse,
+    JobCreateRequest,
+    JobResponse,
+    JobSkillItem,
+    JobSummaryResponse,
+    MatchCreateRequest,
+    MatchResponse,
+    MatchSummaryResponse,
+    ResumeResponse,
+    ResumeSkillItem,
+    ResumeSummaryResponse,
+    ScoringWeights,
+    TokenResponse,
+    UserLoginRequest,
+    UserRegisterRequest,
+    UserResponse,
+)
+
+__all__ = [
+    "UserRegisterRequest",
+    "UserLoginRequest",
+    "UserResponse",
+    "TokenResponse",
+    "HealthResponse",
+    "ResumeSkillItem",
+    "ResumeSummaryResponse",
+    "ResumeResponse",
+    "JobSkillItem",
+    "JobCreateRequest",
+    "JobSummaryResponse",
+    "JobResponse",
+    "ScoringWeights",
+    "MatchCreateRequest",
+    "BatchMatchRequest",
+    "MatchSummaryResponse",
+    "MatchResponse",
+    "BatchMatchResponse",
+]

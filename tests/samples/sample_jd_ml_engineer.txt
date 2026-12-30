@@ -1,0 +1,25 @@
+Job Title: Machine Learning Engineer
+Company: QuantumNLP Labs
+
+Role Overview
+We are seeking a Machine Learning Engineer to design production NLP and semantic retrieval systems.
+
+Responsibilities
+- Build and evaluate semantic search and document analysis pipelines in Python.
+- Develop scalable REST APIs for model inference using FastAPI and Docker.
+- Collaborate with product engineers on vector database indexing and monitoring.
+- Write clean, well-tested code with Pytest and maintain reproducible ML experiments.
+
+Required Qualifications
+- Strong proficiency in Python, SQL, Machine Learning, and NLP.
+- Hands-on experience with PyTorch or TensorFlow, Scikit-learn, and Hugging Face Transformers.
+- Experience building REST APIs with FastAPI and relational storage using PostgreSQL.
+- Familiarity with vector search tools such as FAISS and Git/GitHub workflows.
+- 0-2 years of experience or strong academic/internship projects in AI/ML.
+
+Preferred Qualifications
+- Nice to have: experience with Kubernetes, AWS, MLflow, and Redis caching.
+- Bonus points for Streamlit dashboards or LangChain/RAG systems.
+
+Education
+Bachelor's or Master's degree in Computer Science, Engineering, or a related quantitative field.

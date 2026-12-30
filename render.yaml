@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: ai-resume-analyzer-api
+    env: docker
+    dockerfilePath: ./docker/Dockerfile.backend
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: AUTH_ENABLED
+        value: "true"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: resume-analyzer-db
+          property: connectionString
+      - key: EMBEDDING_MODEL_NAME
+        value: sentence-transformers/all-MiniLM-L6-v2
+      - key: CORS_ORIGINS
+        sync: false
+
+databases:
+  - name: resume-analyzer-db
+    plan: starter
+    databaseName: resume_analyzer
+    user: resume_user

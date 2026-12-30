@@ -1,0 +1,37 @@
+Aarav Mehta
+aarav.mehta@example.com | +91 9876543210
+https://github.com/aarav-mehta-dev | https://linkedin.com/in/aarav-mehta-dev
+
+Professional Summary
+Final-year Computer Science Engineering student focused on Machine Learning, NLP, and backend Python APIs.
+Experienced in building semantic search pipelines with Sentence Transformers, FAISS, and FastAPI.
+
+Technical Skills
+Programming: Python, SQL, C++, JavaScript
+AI & Machine Learning: Machine Learning, Deep Learning, NLP, PyTorch, Scikit-learn, Hugging Face, Sentence Transformers, spaCy, Pandas, NumPy
+Web Development: FastAPI, Flask, REST APIs, Streamlit
+Databases: PostgreSQL, SQLite, FAISS
+Tools: Git, GitHub, Docker, Pytest
+
+Projects
+AI Semantic Resume Matcher
+- Built a REST API with FastAPI, SQLAlchemy, and Pydantic to parse PDF and DOCX resumes using PyMuPDF.
+- Implemented semantic similarity search using Sentence Transformers (all-MiniLM-L6-v2) and FAISS IndexFlatIP.
+- Added automated unit and integration tests using Pytest and HTTPX with Docker Compose packaging.
+
+Sentiment & Topic Classifier
+- Trained a PyTorch and Hugging Face Transformers pipeline for multi-class text classification achieving 91% F1.
+- Deployed an interactive evaluation dashboard using Streamlit and Plotly.
+
+Experience
+Machine Learning Intern — NovaAI Research (May 2025 - Aug 2025)
+- Developed NLP preprocessing and named-entity extraction workflows in Python and spaCy.
+- Optimized PostgreSQL indexing for analytical feature queries, reducing p95 latency by 35%.
+- Collaborated via Git and GitHub pull requests with CI checks.
+
+Education
+B.Tech in Computer Science and Engineering, National Institute of Technology (2022 - 2026) | CGPA: 8.9/10
+
+Certifications
+- DeepLearning.AI Natural Language Processing Specialization (Coursera)
+- AWS Certified Cloud Practitioner

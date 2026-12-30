@@ -1,0 +1,22 @@
+Maya Verma
+maya.verma@example.com | +1 555-234-9876
+https://github.com/mayaverma-be
+
+Summary
+Backend software engineer with 3 years of experience designing REST APIs and microservices.
+Also love to go to hackathons and express ideas clearly, and I manage the rest of the team sprint schedule.
+
+Skills
+Python, Java, NodeJS, Express.js, Django, FastAPI, REST APIs, GraphQL, PostgreSQL, MySQL, Redis, MongoDB, Docker, Kubernetes, Git, GitHub, Linux, CI/CD, Pytest
+
+Experience
+Backend Software Engineer — CloudPulse Inc. (2023 - Present)
+- Built scalable REST APIs using FastAPI, Django, and NodeJS backed by PostgreSQL and Redis caching.
+- Containerized microservices using Docker and deployed them on Kubernetes clusters with CI/CD pipelines.
+- Maintained comprehensive integration tests with Pytest and Postman.
+
+Education
+Bachelor of Science in Computer Science, State University (2019 - 2023)
+
+Certifications
+- Certified Kubernetes Application Developer (CKAD)

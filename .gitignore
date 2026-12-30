@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Database & Local Artifacts
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+reports/*.pdf
+ml_models/faiss_index/*
+!ml_models/.gitkeep
+!reports/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker / Logs
+*.log
+logs/
